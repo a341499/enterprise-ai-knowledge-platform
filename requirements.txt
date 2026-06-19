@@ -1,0 +1,28 @@
+# UI
+
+streamlit
+
+# Backend APIs
+
+fastapi
+uvicorn
+
+# Vector Database
+
+chromadb
+
+# Embeddings
+
+sentence-transformers
+
+# LLM Integration
+
+ollama
+
+# Data Processing
+
+pandas
+
+# Environment Management
+
+python-dotenv

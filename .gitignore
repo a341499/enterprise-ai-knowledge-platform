@@ -1,0 +1,59 @@
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+
+venv/
+.env/
+.venv/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Operating system
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Local databases
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# Environment variables
+
+.env
+
+# Temporary files
+
+tmp/
+temp/
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Ollama generated local artifacts
+
+models/
