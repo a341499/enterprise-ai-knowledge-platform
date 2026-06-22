@@ -1,35 +1,71 @@
-# Define a function that splits document text into smaller fixed-size chunks.
+# Define a function that splits text into word-aware chunks.
 def chunk_text(text, chunk_size=300):
 
-    # Create an empty list that will store all generated chunks.
+    # Create an empty list to store the final chunks.
     chunks = []
 
-    # Start reading the text from the first character.
+    # Store the total length of the input text.
+    text_length = len(text)
+
+    # Start reading from the first character in the text.
     start = 0
 
-    # Continue creating chunks until the start position reaches the end of the text.
-    while start < len(text):
+    # Continue chunking until the start position reaches the end of the text.
+    while start < text_length:
 
-        # Calculate where the current chunk should end.
+        # Calculate the maximum possible end position for the current chunk.
         end = start + chunk_size
 
-        # Extract the current chunk from the full text.
-        chunk = text[start:end]
+        # If the calculated end goes beyond the text length, use the actual text length.
+        if end >= text_length:
 
-        # Add the current chunk to the list of chunks.
-        chunks.append(chunk)
+            # Extract the final chunk from the current start position to the end of the text.
+            chunk = text[start:text_length]
 
-        # Move the start position forward to the next chunk.
-        start = end
+            # Remove leading and trailing whitespace from the final chunk.
+            chunk = chunk.strip()
 
-    # Return the complete list of generated chunks.
+            # Add the final chunk only if it contains text.
+            if chunk:
+
+                # Store the cleaned final chunk.
+                chunks.append(chunk)
+
+            # Stop the loop because the full text has been processed.
+            break
+
+        # Find the last space before the chunk boundary so words are not split.
+        split_position = text.rfind(" ", start, end)
+
+        # If no space is found, fall back to the original end position.
+        if split_position == -1:
+
+            # Use the calculated end position when no safe word boundary exists.
+            split_position = end
+
+        # Extract the chunk from the current start position to the safe split position.
+        chunk = text[start:split_position]
+
+        # Remove leading and trailing whitespace from the chunk.
+        chunk = chunk.strip()
+
+        # Add the chunk only if it contains text.
+        if chunk:
+
+            # Store the cleaned chunk.
+            chunks.append(chunk)
+
+        # Move the start position to the character after the split position.
+        start = split_position + 1
+
+    # Return the complete list of word-aware chunks.
     return chunks
 
 
 # Run this test block only when this file is executed directly.
 if __name__ == "__main__":
 
-    # Define sample text so the chunking module can be tested independently.
+    # Define sample text with repeated words to test word-aware chunking.
     sample_text = "AIGA1 Enterprise AI Knowledge Platform " * 20
 
     # Split the sample text into chunks of 100 characters each.
