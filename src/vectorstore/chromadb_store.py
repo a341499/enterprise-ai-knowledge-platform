@@ -72,40 +72,7 @@ if __name__ == "__main__":
         f"{store.get_collection_name()}"
     )
 
-    # Define a sample document identifier.
-    sample_document_id = "sample_chunk_001"
-
-    # Define sample document text.
-    sample_document_text = (
-        "Enterprise AI Knowledge Platform "
-        "supports semantic retrieval."
-    )
-
-    # Define a small sample embedding vector
-    # for storage testing.
-    sample_embedding_vector = [0.1, 0.2, 0.3, 0.4]
-
-    # Define metadata that describes the source
-    # of the sample document.
-    sample_metadata = {
-        "source_document": "sample_enterprise_knowledge.md",
-        "chunk_number": 1
-    }
-
-    # Store the sample document, embedding,
-    # and metadata in ChromaDB.
-    store.add_document(
-        document_id=sample_document_id,
-        document_text=sample_document_text,
-        embedding_vector=sample_embedding_vector,
-        metadata=sample_metadata
-    )
-
-    # Display a success message after storage completes.
-    print("\nDocument Stored Successfully")
-
-    # Display the number of documents currently
-    # stored in the collection.
+    # Display the number of documents currently stored.
     print(
         f"Documents Stored : "
         f"{store.get_document_count()}"

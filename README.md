@@ -1,150 +1,247 @@
-\# AIGA1 — Enterprise AI Knowledge Platform
-
-
+# AIGA1 — Enterprise AI Knowledge Platform
 
 AI Generalist Accelerator (AIGA) Portfolio Project
 
+---
 
+## Overview
 
-\## Status
+Enterprise AI Knowledge Platform is an enterprise-grade Retrieval-Augmented Generation (RAG) system designed to ingest organizational knowledge, generate embeddings, perform semantic retrieval, assemble contextual information, and generate grounded AI responses using local Large Language Models (LLMs).
 
+The platform demonstrates modern AI infrastructure patterns including:
 
+- Knowledge ingestion pipelines
+- Vector databases
+- Embedding generation
+- Semantic search
+- Context assembly
+- Retrieval-Augmented Generation (RAG)
+- Local LLM execution
+- Streamlit-based AI applications
 
-PLANNED
+---
 
+## Key Features
 
+### Knowledge Ingestion
 
-\---
+- Document loading
+- Document normalization
+- Smart chunking
+- Embedding generation
+- ChromaDB vector storage
 
+### Semantic Retrieval
 
+- Similarity search
+- Vector retrieval
+- Context assembly
+- Knowledge grounding
 
-\## Overview
+### AI Response Generation
 
+- Local LLM execution
+- Grounded response generation
+- Retrieval-Augmented Generation (RAG)
+- Enterprise knowledge question answering
 
+### User Experience
 
-AIGA1 is an enterprise-grade AI knowledge platform designed to combine:
+- Streamlit web application
+- Interactive question interface
+- Grounded answer presentation
 
+---
 
+## Architecture Diagram
 
-\* Enterprise knowledge ingestion
+![Enterprise AI Knowledge Platform Architecture](architecture/enterprise-ai-knowledge-platform_architecture.png)
 
-\* Retrieval-Augmented Generation (RAG)
+---
 
-\* Local LLM infrastructure
+## Implemented Features
 
-\* Multi-model experimentation
+### Knowledge Pipeline
 
-\* Claude workflows
+- Document Loader
+- Document Normalizer
+- Smart Chunker
+- Embedding Generator
+- ChromaDB Integration
 
-\* Codex workflows
+### Retrieval Pipeline
 
-\* Backend AI services
+- Semantic Search
+- Retrieval Engine
+- Context Assembly
 
+### Response Pipeline
 
+- Grounded Response Generator
+- Ollama Integration
+- Llama 3.2 Integration
 
-The objective is to create a reusable AI platform that supports knowledge discovery, semantic search, grounded AI responses, and AI-assisted engineering workflows.
+### User Interface
 
+- Streamlit Application
+- End-to-End Question Answering Workflow
 
+---
 
-\---
+## Business Outcomes
 
+- Faster enterprise knowledge discovery
+- Semantic retrieval of organizational knowledge
+- Grounded AI responses
+- Reduced information search effort
+- Reusable AI knowledge infrastructure
+- Foundation for enterprise AI assistants
+- Local AI deployment capability
 
+---
 
-\## Accelerator Coverage
+## Portfolio Focus
 
+This project demonstrates:
 
+- Retrieval-Augmented Generation (RAG)
+- Semantic Search
+- Vector Databases
+- ChromaDB
+- Embeddings
+- Ollama
+- Local LLM Deployment
+- Prompt Engineering
+- Streamlit Development
+- AI Infrastructure Engineering
 
-\* Topic #1 — Master AI Playgrounds \& Local Models
+---
 
-\* Topic #8 — Claude Mastery
+## Technology Stack
 
-\* Topic #9 — Claude Advanced Applications
+| Layer | Technology |
+|---------|------------|
+| UI | Streamlit |
+| Retrieval | Semantic Search |
+| Vector Database | ChromaDB |
+| Embeddings | nomic-embed-text |
+| LLM Runtime | Ollama |
+| Model | llama3.2:1b |
+| Language | Python |
 
-\* Topic #11 — Building the Backend for Your AI Systems
+---
 
-\* Topic #12 — Codex Deepdive
+## Screenshots
 
+### Home Page
 
+![Home Page](screenshots/home_page.png)
 
-\---
+### Question and Answer
 
+![Question Answer](screenshots/question_answer.png)
 
+### End-to-End Demo
 
-\## Planned Technology Stack
+![End To End Demo](screenshots/end_to_end_demo.png)
 
+---
 
+## Installation
 
-| Layer           | Technology             |
+### Create Virtual Environment
 
-| --------------- | ---------------------- |
+```bash
+python -m venv venv
+```
 
-| UI              | Streamlit              |
+### Activate Environment
 
-| Backend API     | FastAPI                |
+```bash
+venv\Scripts\activate
+```
 
-| Vector Database | ChromaDB               |
+### Install Dependencies
 
-| Local LLM       | Ollama                 |
+```bash
+pip install -r requirements.txt
+```
 
-| Models          | Llama 3.2+             |
+### Start Ollama
 
-| Embeddings      | Local Embedding Models |
+```bash
+ollama serve
+```
 
-| Language        | Python                 |
+### Pull Required Models
 
+```bash
+ollama pull llama3.2:1b
+ollama pull nomic-embed-text
+```
 
+---
 
-\---
+## Run Application
 
+```bash
+streamlit run src/ui/app.py
+```
 
+---
 
-\## Planned Deliverables
+## Sample Question
 
+```text
+What does the Enterprise AI Knowledge Platform support?
+```
 
+## Sample Answer
 
-\* Enterprise AI Knowledge Platform
+```text
+Semantic retrieval.
+```
 
-\* Knowledge Ingestion Engine
+---
 
-\* Retrieval System
+## Project Structure
 
-\* Vector Database Integration
+```text
+enterprise-ai-knowledge-platform/
 
-\* Backend API Services
+├── architecture/
+├── data/
+├── docs/
+├── screenshots/
+├── src/
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-\* Streamlit User Interface
+---
 
-\* Architecture Diagram
+## Portfolio Skills Demonstrated
 
-\* Documentation
+- Python
+- ChromaDB
+- Ollama
+- Embeddings
+- Semantic Search
+- Vector Databases
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Streamlit
+- Enterprise AI Platforms
 
-\* GitHub Showcase
+---
 
-\* LinkedIn Showcase
+## MVP Status
 
+Version: 1.0
 
+Status: MVP COMPLETE ✅
 
-\---
+---
 
-
-
-\## Current Phase
-
-
-
-Requirements \& Architecture Planning
-
-
-
-\---
-
-
-
-\## Project Status
-
-
-
-In Progress 🚀
-
-
-
+AI Generalist Accelerator (AIGA) Portfolio Project

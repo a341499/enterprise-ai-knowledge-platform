@@ -31,8 +31,6 @@ def generate_embedding(text):
     return embedding
 
 
-# Execute this block only when the file is
-# run directly from the command line.
 if __name__ == "__main__":
 
     # Define a sample text chunk for testing.
@@ -41,24 +39,32 @@ if __name__ == "__main__":
     # Generate a real embedding.
     embedding = generate_embedding(sample_chunk)
 
-# Display a heading.
-print("\nEmbedding Test\n")
+    # Display a heading.
+    print("\nEmbedding Test\n")
 
-# Display the source text.
-print(f"Text : {embedding['text']}")
+    # Display the source text.
+    print(f"Text : {embedding['text']}")
 
-# Display the Python type of the embedding object.
-print(f"Embedding Type : {type(embedding['embedding'])}")
+    # Display the Python type of the embedding object.
+    print(f"Embedding Type : {type(embedding['embedding'])}")
 
-# Display the vector size.
-print(f"Embedding Dimensions : {len(embedding['embedding'])}")
+    # Display the vector size.
+    print(
+        f"Embedding Dimensions : "
+        f"{len(embedding['embedding'])}"
+    )
 
-# Verify that a vector was actually generated.
-print(f"Vector Generated : {len(embedding['embedding']) > 0}")
+    # Verify that a vector was actually generated.
+    print(
+        f"Vector Generated : "
+        f"{len(embedding['embedding']) > 0}"
+    )
 
-# Display the first five values only
-# to keep output readable.
-print(f"First 5 Values : {embedding['embedding'][:5]}")
+    # Display first five values.
+    print(
+        f"First 5 Values : "
+        f"{embedding['embedding'][:5]}"
+    )
 
-# Display a success message.
-print("\nEmbedding Generation Successful")
+    # Display success message.
+    print("\nEmbedding Generation Successful")

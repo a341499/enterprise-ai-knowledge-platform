@@ -57,3 +57,6 @@ dist/
 # Ollama generated local artifacts
 
 models/
+
+# ChromaDB runtime artifacts
+data/chromadb/
